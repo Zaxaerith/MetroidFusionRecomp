@@ -1,5 +1,20 @@
 # MetroidFusionRecomp — Experimental Preview
 
+<p align="center"><img src="docs/media/banner.svg" alt="Metroid Fusion  Recomp" width="100%"></p>
+
+<p align="center">
+  <img alt="original: GBA" src="https://img.shields.io/badge/original-GBA-6552a5?style=flat-square">
+  <img alt="target: Windows" src="https://img.shields.io/badge/target-Windows-0078D4?style=flat-square">
+  <a href="https://github.com/mstan/gbarecomp"><img alt="framework: GBARecomp" src="https://img.shields.io/badge/framework-GBARecomp-526d85?style=flat-square"></a>
+  <a href="LICENSE"><img alt="integration license: MIT" src="https://img.shields.io/badge/integration%20license-MIT-506779?style=flat-square"></a>
+  <img alt="status: Experimental preview" src="https://img.shields.io/badge/status-Experimental%20preview-b38a42?style=flat-square">
+  <a href="https://github.com/Zaxaerith/MetroidFusionRecomp/releases"><img alt="Published release" src="https://img.shields.io/github/v/release/Zaxaerith/MetroidFusionRecomp?style=flat-square&amp;include_prereleases"></a>
+</p>
+<p align="center"><a href="https://github.com/Zaxaerith/MetroidFusionRecomp/releases">Releases</a> · <a href="https://github.com/Zaxaerith/MetroidFusionRecomp/issues">Issues</a> · <a href="LICENSE">License</a></p>
+<p align="center">Unofficial project · Bring your own legally obtained ROM and BIOS · See verified scope below</p>
+
+---
+
 Windows recompilation of Metroid Fusion (USA) using pinned GBARecomp and recomp-ui.
 **Full-game compatibility is not exhaustively tested. Interpreter fallback remains.**
 Runtime compilation defaults OFF; this is not a fully static/native release.
